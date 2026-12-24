@@ -1,6 +1,6 @@
 # I-MVC
 
-**Status · 19 December 2026.** Architecture proposal for public review. The implementation and comparison are planned.
+**Status · 24 December 2026.** Architecture proposal for public review. A first prototype is available and the comparison is planned.
 
 A user approves a renewal reminder for 11 May. Their departure date changes, so the same operation with the same arguments would now schedule it for 9 May. What did the user agree to? Would the web app and the assistant make the same decision?
 
@@ -13,6 +13,7 @@ The application establishes what an action would do, checks what the user approv
 1. [Renewal example](examples/renewal.md) walks through a direct read, an approved write and a change after approval.
 2. [Architecture v0.3.1](specs/architecture/v0.3.1.md) defines the Core principles, architectural boundaries and initial conformance scenarios. Its [review and assessment guidance (§4.7)](specs/architecture/v0.3.1.md#47-adversarial-review-and-assessment-guidance) shows how to assess the renewal cases.
 3. [Conventional baseline](docs/conventional-baseline.md) describes the shared-services design the prototype will be compared against.
+4. [I-MVC prototype](https://github.com/Bershik/i-mvc-prototype) implements the first slice of the renewal scenario.
 
 ## What the experiment will test
 
